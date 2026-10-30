@@ -20,7 +20,6 @@
     # Secret storage
     agenix.url = "github:ryantm/agenix";
     agenix.inputs.nixpkgs.follows = "nixpkgs";
-    agenix.inputs.darwin.follows = ""; # Don't download darwin deps
 
     # Ultimate Guitar Downloader
     ugd.url = "github:tarneaux/ugd";
